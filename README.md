@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>A day planner for 3D, VFX and film artists.</b><br>
+<p align="center"><b>An opensource day planner for 3D, VFX and film artists.</b><br>
 Calendar, tasks and notes, plus shots, renders and billable time, in one window on Windows.</p>
 
 <p align="center">
