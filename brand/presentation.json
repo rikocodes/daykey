@@ -1,0 +1,36 @@
+{
+  "brand": "Dailies",
+  "tagline": "Your day, keyed",
+  "brief": "A Windows day planner for 3D, VFX, film and game artists: calendar, tasks, notes, shots, renders and time in one dark, quiet workspace. The mark should feel precise, calm and crafted, and speak the artist's language without film clichés.",
+  "adjectives": ["precise", "calm", "crafted", "cinematic"],
+  "criteria": "Distinct from calendar-and-checkmark planner icons, readable at 16 px in the taskbar, works in one colour, and recognisable to artists at a glance.",
+  "mockups": ["app-icon", "favicon-tab", "website", "sticker", "social", "tshirt"],
+  "nav": ["Features", "For artists", "Download"],
+  "brand_color": "#7c8cff",
+  "tile_color": "#18191d",
+  "greyscale": false,
+  "designer": "Dailies",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Keyframe D",
+      "symbol": "dailies-symbol.svg",
+      "lockup": "dailies-horizontal.svg",
+      "symbol_on_tile": "dailies-symbol-on-dark.svg",
+      "lockup_on_dark": "dailies-horizontal-on-dark.svg",
+      "idea": "A D whose counter is an animation keyframe: every day is a key.",
+      "rationale": [
+        "The keyframe diamond is shared by Maya, Blender, After Effects and Unreal, so artists read it instantly",
+        "In colour the diamond is the selected key, in the app's violet accent",
+        "One solid shape with a heavier small-size cut for 16 to 32 px",
+        "The wordmark's i-dots repeat the diamond, so the system holds together"
+      ]
+    }
+  ],
+  "recommendation": "Keyframe D, final artwork. Use the colour app icon on the taskbar and installer; the one-colour mark everywhere colour isn't available.",
+  "next_steps": [
+    "Icon is live in the app, the window and the installer",
+    "Run a trademark search before any public launch",
+    "Extend the diamond into empty states and the loading moment if wanted"
+  ]
+}

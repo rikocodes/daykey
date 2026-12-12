@@ -1,0 +1,19 @@
+node_modules/
+dist/
+release/
+release-build/
+*.log
+*.tsbuildinfo
+__pycache__/
+
+# local tool state
+.claude/settings.local.json
+.impeccable/questions/
+
+# secrets
+google-oauth.json
+.env
+.env.*
+
+# plan workspaces
+.superpowers/

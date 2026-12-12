@@ -1,0 +1,76 @@
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+
+:root {
+  --bg: #0f1012;
+  --rail: #141518;
+  --raised: #1a1c20;
+  --raised-2: #212328;
+  --hover: #1d1f24;
+  --line: #222429;
+  --line-2: #2c2f35;
+  --line-3: #363940; /* a control border on hover */
+  --text: #e6e7ea;
+  --text-2: #a3a6ad;
+  --text-3: #8b8f98; /* 5.1:1 on --bg */
+  --accent: #7c8cff;
+  --accent-soft: rgba(124, 140, 255, 0.14);
+  --accent-text: #aab5ff;
+  --danger: #ef7d7d;
+  --ok: #5fbf85;
+  --warn: #e5b84b;
+
+  --ui: 'Segoe UI Variable Text', 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --display: 'Segoe UI Variable Display', 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 10px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-float: 0 12px 32px -8px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.35);
+  --titlebar: 36px;
+
+  color-scheme: dark;
+}
+
+/* In the base layer so shadcn utilities override these element defaults. */
+@layer base {
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.45 var(--ui);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  user-select: none;
+}
+input, textarea, [contenteditable] { user-select: text; }
+button, input, select, textarea { font: inherit; color: inherit; }
+/* The part of Tailwind's preflight shadcn controls rely on: no browser fill or border of their own. */
+button, input, select, textarea { background-color: transparent; border: 0 solid; }
+button { cursor: default; }
+h1, h2, h3, p { margin: 0; }
+::selection { background: rgba(124, 140, 255, 0.35); color: #fff; }
+input, textarea { caret-color: var(--accent); }
+
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2d33; border-radius: 10px; border: 3px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-thumb:hover { background: #383c44; border: 3px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-corner { background: transparent; }
+}
+
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 12.5px; letter-spacing: 0; }
+.num { font-variant-numeric: tabular-nums; }
+
+.drag { -webkit-app-region: drag; }
+.no-drag { -webkit-app-region: no-drag; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
